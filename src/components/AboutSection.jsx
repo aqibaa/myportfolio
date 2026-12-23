@@ -35,13 +35,7 @@ const AboutSection = () => {
                 Get In Touch
               </a>
 
-              <a
-                href="public/resume/AqibResumeN.pdf" 
-                download="AqibResumeN.pdf" 
-                className="px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300"
-              >
-                Download Resume
-              </a>
+             <a href="/resume/AqibResumeN.pdf" download="AqibResumeN.pdf" target="_blank" rel="noopener noreferrer">
             </div>
           </div>
 
