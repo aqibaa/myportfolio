@@ -51,6 +51,24 @@ const projects = [
     demoUrl: "https://my-e-shop-iota.vercel.app/",
     githubUrl: "https://github.com/aqibaa/My-E-Shop",
   },
+   {
+      id: 6,
+    title: "FlowDesk Service Delivery Tool",
+    description:"Internal service-delivery and project-tracking tool for a digital agency. Two roles — admin and employee — no client portal.",
+    image: "/images/project7.png",
+    tags: ["Next-js", "Tailwind", "PostgreSQL", "Shadcn/ui", "Supabase", "(PostgreSQL, Auth, RLS)", "Zod", "Recharts"],
+    demoUrl: "https://flowdesk-olive-two.vercel.app/",
+    githubUrl: "https://github.com/aqibaa/flowdesk",
+  },
+   {
+      id: 7,
+    title: "Bugpulse",
+    description:"BugPulse is a bug-tracking web app inspired by tools like Jira and Linear. It focuses on the core workflow of an issue tracker: sign in, report an issue, assign it to someone, track its status, and close it.Everything runs on the client. User accounts and bugs are persisted in the browser's localStorage, so the app works as a self-contained demo and a learning project for state management, routing and component design in Vue.",
+    image: "/images/project8.png",
+    tags: ["Vuejs", "Tailwind", "Pinia"],
+    demoUrl: "https://bugpulse-nu.vercel.app/",
+    githubUrl: "https://github.com/aqibaa/bugpulse",
+  },
 ];
 
 const ProjectSection = () => {
